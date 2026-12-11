@@ -47,13 +47,13 @@ for order in orders:
 
 grand_total = total_sales + total_delivery
 
-# ১) প্রতিটা অর্ডারের মোট — এক লাইনে
+# ১) প্রতিটা অর্ডারের মোট 
 print("অর্ডারের মোট: " + " | ".join(order_parts))
 
-# ২) সারসংক্ষেপ — এক লাইনে
+# ২) সারসংক্ষেপ
 print(f"মোট বিক্রি {taka}{total_sales:,} + ডেলিভারি {taka}{total_delivery:,} = মোট আদায় {taka}{grand_total:,}")
 
-# ৩) প্রোডাক্ট রিপোর্ট — বেশি টাকা থেকে কম টাকার দিকে, এক লাইনে
+# ৩) প্রোডাক্ট রিপোর্ট — বেশি টাকা থেকে কম টাকার দিকে
 sorted_products = sorted(product_sales.items(), key=lambda x: x[1]["amount"], reverse=True)
 product_line = " | ".join(
     f"{name} {info['qty']}টা ({taka}{info['amount']:,})"
